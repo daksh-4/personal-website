@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=latex 2025.12.1)  21 AUG 2026 17:06
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=latex 2025.12.1)  26 NOV 2026 11:50
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -7,8 +7,8 @@ de"##1"{\Link##1}\expandafter\HCode\else\expandafter\Link\fi}\def\Link#1.a.b.c.
 {\let\HCode\documentstyle\def\documentstyle{\let\documentstyle\HCode\expandafte
 r\def\csname tex4ht\endcsname{#1,html}\def\HCode####1{\documentstyle[tex4ht,}\@
 ifnextchar[{\HCode}{\documentstyle[tex4ht]}}\RequirePackage[#1,html]{tex4ht}}\m
-akeatother\HCode xhtml,fn-in,charset=utf-8,html5.a.b.c.\input "\detokenize{draf
-ts/thesis-writing.tex}"
+akeatother\HCode xhtml,mathml,fn-in,charset=utf-8,html5.a.b.c.\input "\detokeni
+ze{drafts/thesis-writing.tex}"
 (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/tex4ht.sty
 version 2025-02-27-12:30
 Package: tex4ht 
@@ -309,8 +309,10 @@ DOCTYPE'
 --------------------------------------
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )
@@ -357,7 +359,7 @@ option `frames-fn'
 --------------------------------------
 --- Note --- for file extension name xht, use the command line option `xht'
 --------------------------------------
-TeX4ht package options: xhtml,fn-in,charset=utf-8,html5,html
+TeX4ht package options: xhtml,mathml,fn-in,charset=utf-8,html5,html
 --------------------------------------
 --- Note --- To print a timestamp, use the command line option timestamp
 --------------------------------------
@@ -377,8 +379,10 @@ on `imgdir:.../'
 --------------------------------------
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 --------------------------------------
@@ -408,8 +412,10 @@ l4.4ht
 version 2025-03-05-13:44
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/latex.4ht
@@ -430,8 +436,10 @@ ine option `refcaption'
 version 2025-03-05-13:44
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4.4ht
@@ -473,26 +481,32 @@ style="width:\HColWidth"}}
 --------------------------------------
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
---------------------------------------
---- Note --- for pictorial eqnarray, use the command line option `pic-eqnarray'
-
---------------------------------------
---------------------------------------
---- Note --- for pictorial array, use the command line option `pic-array'
---------------------------------------
---------------------------------------
---- Note --- for pictorial $...$ environments, use the command line option `pic
--m' (not recommended!!)
---------------------------------------
---------------------------------------
---- Note --- for pictorial $...$ and $$...$$ environments with latex alt, use t
-he command line option `pic-m+' (not safe!!)
---------------------------------------
---------------------------------------
---- Note --- for pictorial array, use the command line option `pic-array'
---------------------------------------
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+LaTeX Info: Command `\log' is already robust on input line 547.
+LaTeX Info: Command `\lg' is already robust on input line 548.
+LaTeX Info: Command `\ln' is already robust on input line 549.
+LaTeX Info: Command `\sin' is already robust on input line 550.
+LaTeX Info: Command `\arcsin' is already robust on input line 551.
+LaTeX Info: Command `\sinh' is already robust on input line 552.
+LaTeX Info: Command `\cos' is already robust on input line 553.
+LaTeX Info: Command `\arccos' is already robust on input line 554.
+LaTeX Info: Command `\cosh' is already robust on input line 555.
+LaTeX Info: Command `\tan' is already robust on input line 556.
+LaTeX Info: Command `\arctan' is already robust on input line 557.
+LaTeX Info: Command `\tanh' is already robust on input line 558.
+LaTeX Info: Command `\cot' is already robust on input line 559.
+LaTeX Info: Command `\coth' is already robust on input line 560.
+LaTeX Info: Command `\sec' is already robust on input line 561.
+LaTeX Info: Command `\csc' is already robust on input line 562.
+LaTeX Info: Command `\arg' is already robust on input line 563.
+LaTeX Info: Command `\ker' is already robust on input line 564.
+LaTeX Info: Command `\dim' is already robust on input line 565.
+LaTeX Info: Command `\hom' is already robust on input line 566.
+LaTeX Info: Command `\exp' is already robust on input line 567.
+LaTeX Info: Command `\deg' is already robust on input line 568.
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/fontmath.4ht
@@ -501,8 +515,28 @@ version 2022-10-25-13:59
 version 2025-03-05-13:44
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+\tmp:bx=\box55
+LaTeX Font Info:    Trying to load font information for U+msa on input line 147
+4.
+(/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 147
+4.
+(/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+Overfull \hbox (8697.90158pt too wide) in paragraph at lines 1474--1477
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][
+][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][
+][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]  
+ []
+
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/article.4ht
@@ -523,8 +557,10 @@ index=2)
 --------------------------------------
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/inputenc.4ht
@@ -533,8 +569,10 @@ version 2009-05-21-09:32
 version 2025-03-05-13:44
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/amsmath.4ht
@@ -544,10 +582,10 @@ version 2025-01-08-13:38
 version 2025-03-05-13:44
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
-LaTeX Info: Redefining \[ on input line 511.
-LaTeX Info: Redefining \] on input line 511.
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/amstext.4ht
@@ -556,8 +594,10 @@ version 2009-05-21-09:32
 version 2025-03-05-13:44
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/amsbsy.4ht
@@ -566,8 +606,10 @@ version 2009-05-21-09:32
 version 2025-03-05-13:44
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/amsopn.4ht
@@ -576,8 +618,10 @@ version 2009-05-21-09:32
 version 2025-03-05-13:44
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/amssymb.4ht
@@ -586,8 +630,45 @@ version 2009-05-21-09:32
 version 2025-03-05-13:44
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+
+Overfull \hbox (8063.67215pt too wide) in paragraph at lines 3557--3761
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][
+][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][
+][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][
+][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][
+][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][
+][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][
+][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][
+][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][
+][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][
+][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+ [][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][
+][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][
+][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][
+][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][
+][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][
+][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][
+][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]  
+ []
+
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/amsfonts.4ht
@@ -596,8 +677,10 @@ version 2024-11-03-05:51
 version 2025-03-05-13:44
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/amsthm.4ht
@@ -606,8 +689,10 @@ version 2009-05-21-09:32
 version 2025-03-05-13:44
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/geometry.4ht
@@ -616,8 +701,10 @@ version 2016-07-01-08:55
 version 2025-03-05-13:44
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/graphicx.4ht
@@ -626,8 +713,10 @@ version 2022-01-12-13:53
 version 2025-03-05-13:44
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/graphics.4ht
@@ -646,8 +735,10 @@ x is unavailable try `Gin-dim+'; neither is recommended
 --------------------------------------
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/dvips.4ht
@@ -656,8 +747,10 @@ version 2009-05-21-09:32
 version 2025-03-05-13:44
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/hyperref.4ht
@@ -668,8 +761,10 @@ LaTeX Info: Redefining \autoref on input line 88.
 version 2025-03-05-13:44
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/nameref.4ht
@@ -678,8 +773,10 @@ version 2025-03-03-13:56
 version 2025-03-05-13:44
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/pd1enc.4ht
@@ -688,8 +785,10 @@ version 2009-05-21-09:32
 version 2025-03-05-13:44
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/url.4ht
@@ -702,8 +801,10 @@ version 2025-03-05-13:44
 --------------------------------------
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/color.4ht
@@ -712,8 +813,10 @@ version 2022-02-01-14:27
 version 2025-03-05-13:44
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/dvipsnam.4ht
@@ -723,23 +826,27 @@ l/texlive/2025/texmf-dist/tex/generic/tex4ht/html4.4ht
 version 2025-03-05-13:44
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4.4ht
 version 2025-03-05-13:44
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/unicode.4ht
 version 2024-12-15-07:18
-) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html4-math.4ht
-version 2024-09-27-10:13
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/mathml.4ht
+version 2025-02-26-14:10
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html-mml.4ht
+version 2025-01-09-13:26
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/tex4ht/html5.4ht
 version 2024-04-09-09:36
 )) (/usr/local/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-dvips.def
 File: l3backend-dvips.def 2024-05-08 L3 backend support: dvips
-\l__pdf_internal_box=\box55
-\l__pdf_backend_content_box=\box56
-\l__pdf_backend_model_box=\box57
+\l__pdf_internal_box=\box56
+\l__pdf_backend_content_box=\box57
+\l__pdf_backend_model_box=\box58
 \g__pdf_backend_annotation_int=\count294
 \g__pdf_backend_link_int=\count295
 \g__pdf_backend_link_sf_int=\count296
@@ -813,12 +920,12 @@ L3 programming layer <2025-01-18>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 14443 strings out of 473191
- 211711 string characters out of 5715826
- 742937 words of memory out of 5000000
- 37339 multiletter control sequences out of 15000+600000
- 559435 words of font info for 38 fonts, out of 8000000 for 9000
+ 14988 strings out of 473191
+ 220101 string characters out of 5715826
+ 928315 words of memory out of 5000000
+ 37809 multiletter control sequences out of 15000+600000
+ 563891 words of font info for 55 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 80i,7n,96p,1126b,476s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 80i,7n,96p,1133b,476s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on thesis-writing.dvi (2 pages, 20968 bytes).
+Output written on thesis-writing.dvi (2 pages, 63084 bytes).

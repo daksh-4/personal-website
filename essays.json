@@ -105,18 +105,6 @@
         ]
     },
     {
-        "title": "What it was like writing my thesis",
-        "url": "essays/what-it-was-like-writing-my-thesis.html",
-        "date": "2026-08",
-        "category": "",
-        "nodes": [
-            "Work"
-        ],
-        "links": [
-            "essays/three-terms-in-cambridge.html"
-        ]
-    },
-    {
         "title": "Low Yield Learning",
         "url": "essays/low-yield-learning.html",
         "date": "2026-08",
@@ -145,5 +133,17 @@
             "Reading"
         ],
         "links": []
+    },
+    {
+        "title": "What it was like writing my thesis",
+        "url": "essays/what-it-was-like-writing-my-thesis.html",
+        "date": "2026-08",
+        "category": "",
+        "nodes": [
+            "Work"
+        ],
+        "links": [
+            "essays/three-terms-in-cambridge.html"
+        ]
     }
 ]

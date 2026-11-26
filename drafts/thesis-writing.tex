@@ -73,6 +73,13 @@ I also found that it helped with blocks. It is almost like increasing the surfac
 
 This style of writing lends itself to multiple passes. Create material, decide what it actually means, make it clearer, add references, remove, reposition. Much of my thesis was produced by writing sentences that I knew were not very good, leaving myself specific instructions about what was missing and gradually turning those instructions into something coherent. And perhaps that is a better description of how the thesis was actually written. It wasn’t written from beginning to end. It was assembled.
 
-Here is \href{../files/Mehta\%20Daksh\%20thesis.pdf}{a link to my current thesis}, bearing in my mind I have not had my viva yet and it may be subject to revisions in the future. 
+Here is \href{../files/Mehta\%20Daksh\%20thesis.pdf}{a link to my current thesis}, bearing in my mind I have not had my viva yet and it may be subject to revisions in the future.
+
+% Grey box. \HCode only exists when make4ht builds the web page, so TeXstudio
+% ignores these two lines and just prints the text as a normal paragraph.
+\ifdefined\HCode\ifvmode\IgnorePar\fi\EndP\HCode{<div class="grey-box">}\fi
+Update, November 2026: the thesis has since been through corrections. Here is the \href{../files/mehta-daksh-thesis-corrected.pdf}{corrected version}, and a \href{../files/mehta-daksh-thesis-corrected-highlighted.pdf}{version with the changes highlighted} if you want to see what changed.
+\ifdefined\HCode\ifvmode\IgnorePar\fi\EndP\HCode{</div>}\fi
+
 
 \end{document}

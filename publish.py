@@ -182,6 +182,7 @@ def create_essay_html(title, content, category=None, date="2026", unlisted=False
         .nav {{ margin-bottom: 30px; }}
         .nav a {{ margin-right: 15px; }}
         .content {{ transition: opacity 0.15s ease; }}
+        .grey-box {{ background-color: #e8e8e0; padding: 15px; margin-top: 30px; margin-bottom: 20px; }}
         #version-bar {{ margin-bottom: 30px; display: none; }}
         #version-bar input[type=range] {{
             width: 100%;
