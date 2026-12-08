@@ -141,9 +141,17 @@ def filename_from_title(title):
     clean = re.sub(r'[^a-zA-Z0-9 ]', '', title.lower())
     return clean.replace(' ', '-') + '.html'
 
-def create_essay_html(title, content, category=None, date="2026", unlisted=False):
+def create_essay_html(title, content, category=None, date="2026", unlisted=False, booktabs=False):
     category_meta = f'\n    <meta name="category" content="{category}">' if category else ''
     robots_meta = '\n    <meta name="robots" content="noindex, nofollow">' if unlisted else ''
+    # make4ht draws none of booktabs' rules in HTML, so recreate them in CSS:
+    # top and bottom of the table, and under the header row (the usual place
+    # for \midrule). Only for essays that use \toprule.
+    table_css = '''
+        table.tabular { border-collapse: collapse; margin: 15px auto; border-top: 2px solid #000; border-bottom: 2px solid #000; }
+        table.tabular td { padding: 3px 5px; }
+        div.tabular { overflow-x: auto; }
+        table.tabular tr:first-of-type td { border-bottom: 1px solid #000; }''' if booktabs else ''
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -182,7 +190,7 @@ def create_essay_html(title, content, category=None, date="2026", unlisted=False
         .nav {{ margin-bottom: 30px; }}
         .nav a {{ margin-right: 15px; }}
         .content {{ transition: opacity 0.15s ease; }}
-        .grey-box {{ background-color: #e8e8e0; padding: 15px; margin-top: 30px; margin-bottom: 20px; }}
+        .grey-box {{ background-color: #e8e8e0; padding: 15px; margin-top: 30px; margin-bottom: 20px; }}{table_css}
         #version-bar {{ margin-bottom: 30px; display: none; }}
         #version-bar input[type=range] {{
             width: 100%;
@@ -566,7 +574,8 @@ def main():
     else:
         html_content, category = markdown_to_html(content)
         
-    full_html = create_essay_html(title, html_content, category=category, date=date, unlisted=unlisted)
+    full_html = create_essay_html(title, html_content, category=category, date=date, unlisted=unlisted,
+                                  booktabs=is_tex and r'\toprule' in content)
     
     output_filename = filename_from_title(title)
     output_file = Path('essays') / output_filename
