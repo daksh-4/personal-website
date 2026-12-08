@@ -30,3 +30,4 @@ drafts/*.fls
 drafts/*.fdb_latexmk
 drafts/*.synctex.gz
 drafts/*.pdf
+drafts/*.toc
