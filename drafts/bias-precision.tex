@@ -11,6 +11,7 @@
 \usepackage{geometry}
 \usepackage{graphicx}
 \usepackage{hyperref}
+\usepackage{comment}
 
 \geometry{a4paper, margin=1in}
 
@@ -19,6 +20,8 @@
 \author{Daksh Mehta}
 
 \begin{document}
+	
+IN PROGRESS
 	
 This essay is derived from topics I found challenging to wrap my head around during my MPhil. 
 
@@ -57,6 +60,8 @@ The standard error shrinks as we collect more data and it tells us how tightly t
 	\;\longrightarrow\; \mathrm{Bias}(\hat{\theta})^2 \qquad (n \to \infty).
 \end{equation*}
 More data makes the standard error vanish, but the error settles at the squared bias. We can become more and more confident in a number that is still wrong. 
+
+\begin{comment}
 
 Bias is not always something to remove. Suppose we want to judge a person's height from a blurry photo. The photo gives a reading $x = \theta + \varepsilon$, where $\theta$ is the true height and the noise $\varepsilon$ has mean zero and standard deviation $\sigma = 10$ cm. We also know something before we look at the photo: people in this population are usually around $\mu = 170$ cm, and true heights typically sit a distance $\tau$ from that average (formally, $E[(\mu-\theta)^2]=\tau^2$). If the photo reads 180 cm, taking it at face value is not obviously the best guess. A reading well above average is more likely to be an ordinary person plus some upward noise than a genuinely tall person, so a better guess pulls the reading part of the way back towards 170.
 
@@ -144,6 +149,7 @@ with strict inequality unless $V$ is constant. More generally, $E[f(X)] \neq f(E
 
 Bias and precision are two separate axes of error, and the standard summaries of spread see only one of them. A standard error shrinks with more data whether or not the estimate is right. Bias can be a deliberate trade for lower total error, in which case it tracks the estimator's own knowledge of how reliable its evidence is. And a change in the quality of evidence need not produce a bias, provided the estimator can account for why it changed.
 
+\end{comment}
 
 
 \end{document}
