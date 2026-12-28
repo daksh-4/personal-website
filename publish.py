@@ -191,6 +191,10 @@ def create_essay_html(title, content, category=None, date="2026", unlisted=False
         .nav a {{ margin-right: 15px; }}
         .content {{ transition: opacity 0.15s ease; }}
         .grey-box {{ background-color: #e8e8e0; padding: 15px; margin-top: 30px; margin-bottom: 20px; }}{table_css}
+        blockquote.quote {{ margin: 25px 0; padding: 0 0 0 18px; border-left: 3px solid #ccc; color: #444; }}
+        blockquote.quote p {{ margin: 12px 0; }}
+        div.flushright {{ text-align: right; }}
+        blockquote.quote div.flushright {{ font-size: 12px; color: #666; }}
         #version-bar {{ margin-bottom: 30px; display: none; }}
         #version-bar input[type=range] {{
             width: 100%;
